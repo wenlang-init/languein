@@ -1,0 +1,88 @@
+# pinyin9 人工补充词条：text<TAB>无调小写拼音<TAB>权重
+# 作用：补充上游语料缺失的高频口语词、常见短语，并补充多音字次读音。
+# 脚本按 (text, pinyin) 合并：已存在时权重取 max(原有, 本文件)。
+不	bu	6.0e-7
+你好	ni hao	2.5e-8
+你好吗	ni hao ma	2.0e-9
+中国人	zhong guo ren	3.0e-8
+好的	hao de	2.4e-8
+我的	wo de	3.2e-8
+你的	ni de	1.6e-8
+他的	ta de	1.0e-8
+她的	ta de	4.0e-9
+它的	ta de	2.5e-9
+我们的	wo men de	8.0e-9
+你们的	ni men de	2.0e-9
+他们的	ta men de	3.0e-9
+不知道	bu zhi dao	1.2e-8
+谢谢你	xie xie ni	2.0e-9
+不客气	bu ke qi	3.0e-9
+没问题	mei wen ti	3.0e-9
+什么时候	shen me shi hou	3.0e-9
+什么意思	shen me yi si	3.0e-9
+可以吗	ke yi ma	1.0e-9
+你好吗	ni hao ma	1.0e-9
+我很好	wo hen hao	1.0e-9
+明天见	ming tian jian	2.0e-9
+晚上好	wan shang hao	2.0e-9
+下午好	xia wu hao	1.2e-9
+大家好	da jia hao	2.0e-9
+欢迎使用	huan ying shi yong	1.5e-9
+谢谢大家	xie xie da jia	1.2e-9
+好久不见	hao jiu bu jian	1.2e-9
+好梦	hao meng	8.0e-10
+辛苦啦	xin ku la	8.0e-10
+太好了	tai hao le	2.0e-9
+早上好	zao shang hao	1.0e-9
+晚安	wan an	5.0e-10
+九宫格	jiu gong ge	1.5e-9
+补齐	bu qi	1.5e-9
+拼音输入法	pin yin shu ru fa	5.0e-10
+智能补齐	zhi neng bu qi	6.0e-10
+九宫格拼音	jiu gong ge pin yin	4.0e-10
+机器学习	ji qi xue xi	1.0e-9
+深度学习	shen du xue xi	1.0e-9
+# 高频口语短句（语料按词切分时缺失的整句，用于提升整句命中与连续补齐）
+很好	hen hao	5.0e-8
+我爱你	wo ai ni	1.5e-8
+我想你	wo xiang ni	5.0e-9
+我喜欢你	wo xi huan ni	2.5e-9
+今天天气很好	jin tian tian qi hen hao	8.0e-9
+今天天气不错	jin tian tian qi bu cuo	3.0e-9
+今天很开心	jin tian hen kai xin	1.0e-9
+你今天开心吗	ni jin tian kai xin ma	1.2e-9
+你今天好吗	ni jin tian hao ma	1.2e-9
+我不知道	wo bu zhi dao	2.5e-9
+我明白了	wo ming bai le	1.2e-9
+你在哪里	ni zai na li	1.5e-9
+我在等你	wo zai deng ni	1.0e-9
+很高兴认识你	hen gao xing ren shi ni	1.0e-9
+认识你很高兴	ren shi ni hen gao xing	8.0e-10
+请问一下	qing wen yi xia	1.2e-9
+辛苦你了	xin ku ni le	1.0e-9
+请输入	qing shu ru	1.5e-9
+请输入拼音	qing shu ru pin yin	5.0e-10
+怎么可能	zen me ke neng	1.2e-9
+明天会更好	ming tian hui geng hao	1.0e-9
+# 多音字次读音（权重低于其高频主读音，短语读音由词条覆盖）
+行	hang	2.5e-8
+长	chang	2.0e-8
+乐	yue	8.0e-9
+重	chong	1.2e-8
+还	huan	8.0e-9
+地	de	2.5e-8
+得	de	2.5e-8
+着	zhuo	3.0e-9
+和	huo	1.5e-9
+哪	na	1.0e-9
+都	du	3.0e-9
+少	shao	2.0e-9
+好	hao	2.0e-9
+看	kan	2.0e-9
+中	zhong	2.0e-9
+数	shu	2.0e-9
+传	zhuan	2.0e-9
+为	wei	2.0e-8
+了	liao	2.0e-9
+那	nei	1.0e-9
+这	zhei	1.0e-9

@@ -1,0 +1,5 @@
+# Git LFS: keep large model/runtime binaries out of regular Git objects.
+# GitHub rejects files >100 MB in normal Git; `git lfs install` + `git lfs pull` are required.
+*.bin filter=lfs diff=lfs merge=lfs -text
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.dll filter=lfs diff=lfs merge=lfs -text

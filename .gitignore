@@ -1,0 +1,11 @@
+build/*
+!build/.gitkeep
+data/cache/
+*.exe
+*.obj
+*.o
+*.a
+gmon.out
+__pycache__/
+*.pyc
+.pytest_cache/
